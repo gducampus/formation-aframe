@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>20 - Mini-projet A-Frame</title>
+
+  <!-- Chargement de A-Frame -->
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+
+    <!-- Caméra principale de l'utilisateur -->
+    <!-- Le curseur permet de cliquer sur les objets -->
+    <a-camera position="0 1.6 0">
+      <a-cursor></a-cursor>
+    </a-camera>
+
+    <!-- Ciel de la scène, modifiable avec JavaScript -->
+    <a-sky id="ciel" color="#A8DADC"></a-sky>
+
+    <!-- Sol de la scène -->
+    <a-plane 
+      position="0 0 -4" 
+      rotation="-90 0 0" 
+      width="12" 
+      height="12" 
+      color="#90BE6D">
+    </a-plane>
+
+    <!-- Titre qui change selon l'objet cliqué -->
+    <a-text 
+      id="titre" 
+      value="Bienvenue dans la salle A-Frame" 
+      position="-2.7 3 -5" 
+      color="#000000" 
+      width="6">
+    </a-text>
+
+    <!-- Cube animé en rotation -->
+    <a-box 
+      id="cube" 
+      position="-2 1 -5" 
+      color="#E63946"
+      animation="property: rotation; to: 0 360 0; loop: true; dur: 4000">
+    </a-box>
+
+    <!-- Sphère interactive -->
+    <a-sphere 
+      id="sphere" 
+      position="0 1.2 -5" 
+      radius="0.8" 
+      color="#457B9D">
+    </a-sphere>
+
+    <!-- Cylindre interactif -->
+    <a-cylinder 
+      id="cylindre" 
+      position="2 1 -5" 
+      radius="0.5" 
+      height="2" 
+      color="#F4A261">
+    </a-cylinder>
+
+    <!-- Étiquettes sous forme de textes -->
+    <a-text value="Cube" position="-2.4 2.2 -5" color="black" width="3"></a-text>
+    <a-text value="Sphere" position="-0.5 2.2 -5" color="black" width="3"></a-text>
+    <a-text value="Cylindre" position="1.5 2.2 -5" color="black" width="3"></a-text>
+
+    <!-- Lumière générale -->
+    <a-light type="ambient" intensity="0.5"></a-light>
+
+    <!-- Lumière localisée -->
+    <a-light type="point" position="2 5 -3" intensity="1.2"></a-light>
+
+  </a-scene>
+
+  <script>
+    // Récupération des objets interactifs
+    const cube = document.querySelector('#cube');
+    const sphere = document.querySelector('#sphere');
+    const cylindre = document.querySelector('#cylindre');
+
+    // Récupération du titre et du ciel
+    const titre = document.querySelector('#titre');
+    const ciel = document.querySelector('#ciel');
+
+    // Interaction avec le cube
+    cube.addEventListener('click', function () {
+      titre.setAttribute('value', 'Tu as cliqué sur le cube');
+      cube.setAttribute('color', '#06D6A0');
+    });
+
+    // Interaction avec la sphère
+    sphere.addEventListener('click', function () {
+      titre.setAttribute('value', 'Tu as cliqué sur la sphere');
+      sphere.setAttribute('scale', '1.4 1.4 1.4');
+    });
+
+    // Interaction avec le cylindre
+    cylindre.addEventListener('click', function () {
+      titre.setAttribute('value', 'Ambiance de nuit activée');
+      ciel.setAttribute('color', '#1D3557');
+    });
+  </script>
+</body>
+</html>

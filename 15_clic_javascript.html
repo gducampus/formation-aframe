@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>15 - Clic avec JavaScript</title>
+
+  <!-- Chargement de A-Frame -->
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+
+    <!-- Caméra avec curseur pour cliquer sur les objets -->
+    <a-camera>
+      <a-cursor></a-cursor>
+    </a-camera>
+
+    <!-- id permet de récupérer l'objet en JavaScript -->
+    <a-box id="cube" position="0 1.5 -4" color="red"></a-box>
+
+    <!-- Texte qui sera modifié après le clic -->
+    <a-text id="message" value="Clique sur le cube" position="-1.5 3 -4" color="black"></a-text>
+
+    <a-sky color="#EEEEEE"></a-sky>
+
+  </a-scene>
+
+  <script>
+    // Récupération du cube dans le document HTML
+    const cube = document.querySelector('#cube');
+
+    // Récupération du texte
+    const message = document.querySelector('#message');
+
+    // Ajout d'un événement de clic sur le cube
+    cube.addEventListener('click', function () {
+      // Modification de la couleur du cube
+      cube.setAttribute('color', 'green');
+
+      // Modification du texte affiché
+      message.setAttribute('value', 'Cube cliqué !');
+    });
+  </script>
+</body>
+</html>

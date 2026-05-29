@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>10 - Animation de rotation</title>
+
+  <!-- Chargement de A-Frame -->
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+
+    <!-- animation permet d'animer une propriété d'un objet -->
+    <!-- property: rotation indique que l'on anime la rotation -->
+    <!-- to: 0 360 0 indique une rotation complète sur l'axe Y -->
+    <!-- loop: true répète l'animation en boucle -->
+    <!-- dur: 3000 définit la durée en millisecondes -->
+    <a-box 
+      position="0 1.5 -4" 
+      color="#4CC3D9"
+      animation="property: rotation; to: 0 360 0; loop: true; dur: 3000">
+    </a-box>
+
+    <a-sky color="#EEEEEE"></a-sky>
+
+  </a-scene>
+</body>
+</html>

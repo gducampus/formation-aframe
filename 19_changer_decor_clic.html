@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>19 - Changer le décor avec un clic</title>
+
+  <!-- Chargement de A-Frame -->
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+
+    <!-- Caméra avec curseur pour cliquer sur le cube -->
+    <a-camera>
+      <a-cursor></a-cursor>
+    </a-camera>
+
+    <!-- Ciel dont la couleur sera modifiée par JavaScript -->
+    <a-sky id="ciel" color="#87CEEB"></a-sky>
+
+    <!-- Cube utilisé comme bouton -->
+    <a-box id="bouton" position="0 1.5 -4" color="#FF595E"></a-box>
+
+    <!-- Texte d'instruction -->
+    <a-text value="Clique pour changer le ciel" position="-1.8 2.7 -4" color="black"></a-text>
+
+  </a-scene>
+
+  <script>
+    // Récupération du cube-bouton
+    const bouton = document.querySelector('#bouton');
+
+    // Récupération du ciel
+    const ciel = document.querySelector('#ciel');
+
+    // Variable qui indique si le décor est en mode nuit ou non
+    let nuit = false;
+
+    // Lors du clic, on change la couleur du ciel et du bouton
+    bouton.addEventListener('click', function () {
+      nuit = !nuit;
+
+      if (nuit) {
+        ciel.setAttribute('color', '#0B132B');
+        bouton.setAttribute('color', '#FFD60A');
+      } else {
+        ciel.setAttribute('color', '#87CEEB');
+        bouton.setAttribute('color', '#FF595E');
+      }
+    });
+  </script>
+</body>
+</html>

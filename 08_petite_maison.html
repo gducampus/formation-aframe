@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>08 - Petite maison</title>
+
+  <!-- Chargement de A-Frame -->
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+
+    <!-- Corps de la maison : une grande boîte -->
+    <a-box position="0 1 -5" width="3" height="2" depth="3" color="#F4A261"></a-box>
+
+    <!-- Toit : un cône posé au-dessus de la maison -->
+    <a-cone position="0 2.5 -5" radius-bottom="2.3" height="1.5" color="#E76F51"></a-cone>
+
+    <!-- Porte : petite boîte très fine placée à l'avant -->
+    <a-box position="0 0.5 -3.45" width="0.7" height="1" depth="0.1" color="#6D4C41"></a-box>
+
+    <!-- Sol -->
+    <a-plane position="0 0 -5" rotation="-90 0 0" width="10" height="10" color="#90BE6D"></a-plane>
+
+    <!-- Ciel -->
+    <a-sky color="#A8DADC"></a-sky>
+
+  </a-scene>
+</body>
+</html>

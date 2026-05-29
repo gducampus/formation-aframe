@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>06 - Ajouter un sol</title>
+
+  <!-- Chargement de A-Frame -->
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+
+    <!-- Objet principal -->
+    <a-box position="0 1 -4" color="#4CC3D9"></a-box>
+
+    <!-- Sol de la scène -->
+    <!-- Un plan est vertical par défaut, donc on le tourne de -90 degrés sur X -->
+    <a-plane 
+      position="0 0 -4" 
+      rotation="-90 0 0" 
+      width="10" 
+      height="10" 
+      color="#7BC8A4">
+    </a-plane>
+
+    <!-- Ciel bleu clair -->
+    <a-sky color="#DDEEFF"></a-sky>
+
+  </a-scene>
+</body>
+</html>

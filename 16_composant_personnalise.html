@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>16 - Composant personnalisé</title>
+
+  <!-- Chargement de A-Frame -->
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+
+  <script>
+    // Création d'un composant personnalisé appelé "tourner"
+    AFRAME.registerComponent('tourner', {
+      // La fonction tick est appelée à chaque image
+      tick: function () {
+        // On récupère la rotation actuelle de l'objet
+        const rotation = this.el.getAttribute('rotation');
+
+        // On augmente progressivement la rotation sur l'axe Y
+        rotation.y += 1;
+
+        // On applique la nouvelle rotation à l'objet
+        this.el.setAttribute('rotation', rotation);
+      }
+    });
+  </script>
+</head>
+<body>
+  <a-scene>
+
+    <!-- Le composant personnalisé est utilisé comme un attribut HTML -->
+    <a-box position="0 1.5 -4" color="purple" tourner></a-box>
+
+    <a-sky color="#EEEEEE"></a-sky>
+
+  </a-scene>
+</body>
+</html>

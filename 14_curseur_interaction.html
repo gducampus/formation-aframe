@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>14 - Curseur et interaction</title>
+
+  <!-- Chargement de A-Frame -->
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+
+    <!-- La caméra contient un curseur au centre de l'écran -->
+    <!-- Le curseur permet de viser les objets -->
+    <a-camera>
+      <a-cursor color="black"></a-cursor>
+    </a-camera>
+
+    <!-- Cube interactif -->
+    <!-- mouseenter se déclenche quand le curseur entre sur l'objet -->
+    <!-- mouseleave se déclenche quand le curseur quitte l'objet -->
+    <a-box 
+      position="0 1.5 -4" 
+      color="red"
+      animation__mouseenter="property: scale; to: 1.4 1.4 1.4; startEvents: mouseenter; dur: 300"
+      animation__mouseleave="property: scale; to: 1 1 1; startEvents: mouseleave; dur: 300">
+    </a-box>
+
+    <a-sky color="#EEEEEE"></a-sky>
+
+  </a-scene>
+</body>
+</html>

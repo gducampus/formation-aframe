@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>01 - Première scène A-Frame</title>
+
+  <!-- Chargement de la bibliothèque A-Frame depuis le CDN officiel -->
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+<body>
+  <!-- a-scene représente la scène 3D principale -->
+  <a-scene>
+
+    <!-- a-box crée un cube 3D -->
+    <!-- position="x y z" permet de placer l'objet dans l'espace -->
+    <!-- Ici : x=0, y=1.5, z=-3, donc le cube est devant la caméra -->
+    <a-box position="0 1.5 -3" color="#4CC3D9"></a-box>
+
+    <!-- a-sky définit la couleur ou l'image du ciel autour de la scène -->
+    <a-sky color="#ECECEC"></a-sky>
+
+  </a-scene>
+</body>
+</html>

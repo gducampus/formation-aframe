@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>17 - Texture image</title>
+
+  <!-- Chargement de A-Frame -->
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+
+    <!-- a-assets permet de précharger les ressources utilisées dans la scène -->
+    <a-assets>
+      <!-- Image utilisée comme texture -->
+      <img id="texture-bois" src="https://cdn.aframe.io/a-painter/images/floor.jpg">
+    </a-assets>
+
+    <!-- src="#texture-bois" applique l'image comme texture sur le cube -->
+    <a-box position="0 1.5 -4" src="#texture-bois"></a-box>
+
+    <!-- Sol -->
+    <a-plane position="0 0 -4" rotation="-90 0 0" width="8" height="8" color="#7BC8A4"></a-plane>
+
+    <a-sky color="#EEEEEE"></a-sky>
+
+  </a-scene>
+</body>
+</html>

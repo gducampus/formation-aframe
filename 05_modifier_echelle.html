@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>05 - Modifier l'échelle</title>
+
+  <!-- Chargement de A-Frame -->
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+
+    <!-- scale="x y z" modifie la taille de l'objet -->
+    <!-- Petit cube -->
+    <a-box position="-2 1 -4" scale="0.5 0.5 0.5" color="red"></a-box>
+
+    <!-- Cube normal -->
+    <a-box position="0 1 -4" scale="1 1 1" color="blue"></a-box>
+
+    <!-- Cube agrandi et étiré en hauteur -->
+    <a-box position="2 1 -4" scale="1.5 2 1" color="green"></a-box>
+
+    <a-sky color="#EEEEEE"></a-sky>
+
+  </a-scene>
+</body>
+</html>

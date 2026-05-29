@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>13 - Déplacer la caméra</title>
+
+  <!-- Chargement de A-Frame -->
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+
+    <!-- La caméra représente le point de vue de l'utilisateur -->
+    <!-- position="0 1.6 2" place la caméra à hauteur humaine et légèrement en arrière -->
+    <a-camera position="0 1.6 2"></a-camera>
+
+    <!-- Plusieurs objets pour observer la perspective -->
+    <a-box position="0 1 -4" color="orange"></a-box>
+    <a-sphere position="2 1 -5" color="blue"></a-sphere>
+    <a-cylinder position="-2 1 -5" color="green"></a-cylinder>
+
+    <!-- Sol -->
+    <a-plane position="0 0 -4" rotation="-90 0 0" width="10" height="10" color="#7BC8A4"></a-plane>
+
+    <a-sky color="#EEEEEE"></a-sky>
+
+  </a-scene>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>09 - Ajouter une lumière</title>
+
+  <!-- Chargement de A-Frame -->
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+
+    <!-- Lumière ambiante : éclaire toute la scène de manière uniforme -->
+    <a-light type="ambient" color="#FFFFFF" intensity="0.4"></a-light>
+
+    <!-- Lumière ponctuelle : éclaire depuis un point précis -->
+    <a-light type="point" position="2 4 -3" intensity="1.2"></a-light>
+
+    <!-- Sphère visible sous la lumière -->
+    <a-sphere position="0 1.5 -4" radius="1" color="#FFCC00"></a-sphere>
+
+    <!-- Sol sombre pour mieux voir l'effet de lumière -->
+    <a-plane position="0 0 -4" rotation="-90 0 0" width="8" height="8" color="#555555"></a-plane>
+
+    <!-- Ciel sombre -->
+    <a-sky color="#111111"></a-sky>
+
+  </a-scene>
+</body>
+</html>

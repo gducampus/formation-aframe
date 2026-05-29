@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>02 - Formes de base</title>
+
+  <!-- Chargement de A-Frame -->
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+
+    <!-- Un cube rouge placé à gauche -->
+    <a-box position="-2 1 -4" color="red"></a-box>
+
+    <!-- Une sphère bleue au centre -->
+    <!-- radius définit le rayon de la sphère -->
+    <a-sphere position="0 1.25 -4" radius="1" color="blue"></a-sphere>
+
+    <!-- Un cylindre vert placé à droite -->
+    <!-- radius définit le rayon, height définit la hauteur -->
+    <a-cylinder position="2 1 -4" radius="0.5" height="2" color="green"></a-cylinder>
+
+    <!-- Un plan utilisé comme sol -->
+    <!-- rotation="-90 0 0" met le plan à l'horizontale -->
+    <a-plane position="0 0 -4" rotation="-90 0 0" width="6" height="6" color="#7BC8A4"></a-plane>
+
+    <!-- Couleur de fond de la scène -->
+    <a-sky color="#EEEEEE"></a-sky>
+
+  </a-scene>
+</body>
+</html>

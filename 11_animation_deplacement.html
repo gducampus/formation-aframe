@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>11 - Animation de déplacement</title>
+
+  <!-- Chargement de A-Frame -->
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+
+    <!-- Cette sphère se déplace de gauche à droite -->
+    <!-- property: position anime la position -->
+    <!-- dir: alternate fait repartir l'objet dans l'autre sens -->
+    <a-sphere 
+      position="-2 1.5 -4" 
+      radius="0.5" 
+      color="red"
+      animation="property: position; to: 2 1.5 -4; dir: alternate; loop: true; dur: 2000">
+    </a-sphere>
+
+    <!-- Sol de référence -->
+    <a-plane position="0 0 -4" rotation="-90 0 0" width="8" height="4" color="#7BC8A4"></a-plane>
+
+    <a-sky color="#EEEEEE"></a-sky>
+
+  </a-scene>
+</body>
+</html>

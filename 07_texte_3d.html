@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>07 - Texte 3D</title>
+
+  <!-- Chargement de A-Frame -->
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+
+    <!-- a-text permet d'afficher du texte dans la scène 3D -->
+    <!-- value contient le texte affiché -->
+    <!-- width permet d'ajuster la taille apparente du texte -->
+    <a-text 
+      value="Bienvenue dans A-Frame" 
+      position="-2 2 -4" 
+      color="#000000" 
+      width="5">
+    </a-text>
+
+    <!-- Objet placé sous le texte -->
+    <a-box position="0 1 -4" color="tomato"></a-box>
+
+    <a-sky color="#EEEEEE"></a-sky>
+
+  </a-scene>
+</body>
+</html>
